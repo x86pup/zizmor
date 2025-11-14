@@ -43,7 +43,7 @@ serde_yaml = "0.9.34"
 terminal-link = "0.1.0"
 tracing = "0.1.41"
 tracing-indicatif = "0.3.8"
-tracing-subscriber = { version = "0.3.19", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
 tree-sitter = "0.23.2"
 tree-sitter-bash = "0.23.3"
 yamlpath = "0.12.0"
